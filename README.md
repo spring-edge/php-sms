@@ -1,3 +1,5 @@
+> **This repository is no longer maintained.** Use https://github.com/spring-edge/springedge-php
+
 PHP SMS-Lib
 ================================
 
